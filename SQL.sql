@@ -1,0 +1,3 @@
+CREATE DATABASE bannoithat;
+SHOW DATABASES;
+USE bannoithat;
